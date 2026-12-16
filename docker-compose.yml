@@ -2,7 +2,7 @@ version: '3.9'
 
 services:
   judgesystem:
-    image: ghcr.io/yanorei32/yr32-judgesystem:latest@sha256:925ee8a9c202a32a1462daa8e4991dbb6242247422bc98e8c5cf9f6ad122ce3a
+    image: ghcr.io/yanorei32/yr32-judgesystem:latest@sha256:07d527559bc5075f76d08b28536f891dae9654c9d904c57fbd1f76b2a49854e5
     hostname: judgesystem
     container_name: judgesystem__judgesystem
     init: true
